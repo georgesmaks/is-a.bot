@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "georgesmaks",
+    "email": "smaksjo42@gmail.com"
+  },
+  "description": "Temporary Firebase Hosting DNS ACME challenge for syn.is-a.bot. This TXT record is required to provision the Firebase SSL certificate before switching the service record.",
+  "records": {
+    "TXT": "RkOcWqbgxA6jljvmslYHLUvwkck09FXYTTCEb_53I8k"
+  },
+  "proxied": false
+}
