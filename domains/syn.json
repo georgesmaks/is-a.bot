@@ -5,8 +5,7 @@
   },
   "description": "Personal Syn project website; requested subdomain: syn.is-a.bot.",
   "records": {
-    "CNAME": "3a0323236521058e.vercel-dns-017.com",
-    "TXT": "hosting-site=syn-is-a-bot"
+    "CNAME": "3a0323236521058e.vercel-dns-017.com"
   },
   "proxied": false
 }
